@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Your Cart - Vape Store</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header>
+    <div class="logo">VAPE</div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="shop.html">Shop</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="cart"><a href="cart.html" class="active">🛒</a></div>
+  </header>
+
+  <!-- Cart Section -->
+  <section class="cart-page">
+    <h1>Your Shopping Cart</h1>
+
+    <table class="cart-table">
+      <thead>
+        <tr>
+          <th>Product</th>
+          <th>Price</th>
+          <th>Quantity</th>
+          <th>Total</th>
+        </tr>
+      </thead>
+      <tbody>
+        <!-- Example item (later JS will add real ones) -->
+        <tr>
+          <td>Cloud X200</td>
+          <td>$59.99</td>
+          <td><input type="number" value="1" min="1"></td>
+          <td>$59.99</td>
+        </tr>
+        <tr>
+          <td>Pulse Air</td>
+          <td>$54.99</td>
+          <td><input type="number" value="2" min="1"></td>
+          <td>$109.98</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="cart-summary">
+      <h3>Subtotal: $169.97</h3>
+      <a href="checkout.html">
+  <button class="checkout-btn">Proceed to Checkout</button>
+</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-links">
+      <a href="#">Privacy Policy</a>
+      <a href="#">Terms & Conditions</a>
+      <a href="contact.html">Contact Us</a>
+    </div>
+    <script src="cart.js"></script>
+    
+    <p>© 2025 Vape Store. All Rights Reserved.</p>
+  </footer>
+
+</body>
+</html>
